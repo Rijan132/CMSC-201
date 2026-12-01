@@ -1,0 +1,6 @@
+Sales Summary
+--------------------------
+Total Sales: 1322.10
+Average Sales: 146.90
+Highest Sales: 300.00
+Lowest Sales: 50.25
